@@ -1,6 +1,8 @@
 # PoE2-AutoPath
 AutoPath is a Windows build planner for Path of Exile 2. Find passive tree routes, preview how each node affects damage and defenses, and compare gear upgrades for your build. Start from scratch or import a Path of Building build, then export it back to PoB.
 
+DOWNLOAD - [Download AutoPath for Windows](https://github.com/veiPls/PoE2-AutoPath/releases)
+
 I built AutoPath for Path of Exile 2. Plan your passive tree, compare gear swaps, and see what changes in damage, life, mana, and resists before you apply. Start from scratch or import your Path of Building build.
 
 What AutoPath does
