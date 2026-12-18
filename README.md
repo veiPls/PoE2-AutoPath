@@ -11,9 +11,15 @@ What AutoPath does
 - Inspect equipped gear and compare upgrades for one slot or two supported slots together.
 - See PoB-calculated stat changes and attribute warnings before applying a swap, then export back to PoB.
 
-AutoPath 3.3 | Windows preview
+AutoPath 1.1
 
-Plan passive tree routes, review allocation order, and compare gear changes before applying them. Start from scratch or import a Path of Building Community (PoE2) build. Export back to PoB as XML or a build code.
+A cleaner Gear screen and smarter gear recommendations for Path of Exile 2.
+- See your whole loadout at a glance. The Gear tabs keep all 15 equipment slots, build stats, and main controls visible at 1080p without scrolling.
+- Inspect equipped items without clicking. Hover over an item name to see its active rolls, prefixes, suffixes, and unique effects.
+- Optimize your whole loadout. Compare gear changes together, including upgrades for empty slots, and see the stat changes before applying anything.
+- More accurate recommendations. Gas Arrow’s explosion no longer gets spell-only rolls, and the optimizer considers useful projectile gem-level rolls for Spark and Essence Drain.
+The Tree layout is unchanged.
+
 
 Getting started
 1. Download AutoPath-Windows-x64-RC.zip from Assets below.
